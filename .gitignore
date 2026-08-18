@@ -1,0 +1,19 @@
+# environments & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# frontend
+node_modules/
+dist/
+
+# secrets & logs
+.env
+*.log
+
+# raw dataset (large — see README for download steps)
+notebooks/data/
+
+# notebook-side model dump (the served copy lives in backend/models/)
+notebooks/house_price.pkl
